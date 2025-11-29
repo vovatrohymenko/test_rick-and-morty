@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search Menu</title>
+    <link rel="stylesheet" href="./index.css" />
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="filter">
+      <ul class="filter-list">
+        <li class="filter-item">
+          <h2 class="filter__title">Name</h2>
+          <div class="filter__box">
+            <input class="filter-text" type="text" placeholder="Enter name" />
+          </div>
+        </li>
+        <li class="filter-item">
+          <h2 class="filter__title">Status</h2>
+          <p class="filter-text">Alive</p>
+          <ul class="filter__list">
+            <li class="filter__item">
+              <button class="filter__button" data-filter="alive">Alive</button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="ead">Dead</button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="unknow">
+                Unknow
+              </button>
+            </li>
+          </ul>
+        </li>
+        <li class="filter-item">
+          <h2 class="filter__title">Species</h2>
+          <p class="filter-text">Human</p>
+          <ul class="filter__list">
+            <li class="filter__item">
+              <button class="filter__button" data-filter="human">Human</button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="alien">Alien</button>
+            </li>
+            <li class="filter__item">
+              <button
+                class="filter__button"
+                data-filter="mythological-creature"
+              >
+                Mythological Creature
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="humanoid">
+                Humanoid
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="animal">
+                Animal
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter=" cronenberg">
+                Cronenberg
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="poopybutthole">
+                Poopybutthole
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="robot">Robot</button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="disease">
+                Disease
+              </button>
+            </li>
+          </ul>
+        </li>
+        <li class="filter-item">
+          <h2 class="filter__title">Type</h2>
+          <p class="filter-text">Parasite</p>
+          <ul class="filter__list">
+            <li class="filter__item">
+              <button class="filter__button" data-filter="parasite">
+                Parasite
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="human-with-ants ">
+                Human with ant...
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="superhuman">
+                Superhuman
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="genetic ">
+                Genetic...
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="fish-person">
+                Fish-Person
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="cromulon">
+                Cromulon
+              </button>
+            </li>
+          </ul>
+        </li>
+        <li class="filter-item">
+          <h2 class="filter__title">Gender</h2>
+          <p class="filter-text">All</p>
+          <ul class="filter__list">
+            <li class="filter__item">
+              <button class="filter__button" data-filter="all">All</button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="female">
+                Female
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="male">Male</button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="genderless">
+                Genderless
+              </button>
+            </li>
+            <li class="filter__item">
+              <button class="filter__button" data-filter="unknow">
+                Unknow
+              </button>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </body>
+</html>
